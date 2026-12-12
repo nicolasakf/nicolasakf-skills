@@ -1,6 +1,7 @@
 ---
 name: agent-chat-search
 description: Find past coding-agent chats by topic, keywords, remembered phrases, or a decision when the user may not know which agent or chat it was. Searches local Prime Env Harness, Codex, Claude Code, Cursor, and Antigravity CLI history. Use agent-handoff when a user supplies an ID or exact title and wants to resume the chat.
+license: MIT
 ---
 
 # Agent Chat Search

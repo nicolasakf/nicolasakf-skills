@@ -2,6 +2,7 @@
 name: agent-handoff
 description: Find and read a conversation from another coding agent (Prime Env Harness, Codex, Claude Code, Cursor, or Antigravity CLI) given a chat ID or chat title, then continue that work here. Use when the user pastes/copies an ID or title from one agent and invokes this skill (e.g. /agent-handoff <id-or-title>), or asks to switch context, resume, pick up, or carry on a chat from Prime/Codex/Claude Code/Cursor/Antigravity CLI, or asks "find/read that conversation".
 compatibility: macOS local machine. Uses scripts/find_chat.py (Python 3 stdlib only; ripgrep/grep used opportunistically for fast full-text search). No network, no installs.
+license: MIT
 ---
 
 # Agent Handoff — read a chat from another coding agent

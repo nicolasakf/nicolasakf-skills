@@ -1,0 +1,3 @@
+interface:
+  display_name: "Agent Chat Search"
+  short_description: "Find past coding-agent chats by topic"
